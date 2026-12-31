@@ -60,7 +60,7 @@ ul {
 }
 
 details {
-    background: #a89aa8;
+    background: #283c6d;
     margin: 15px;
     padding: 15px;
     border-radius: 20px;
@@ -77,4 +77,5 @@ iframe {
 
 footer {
     margin-top: 30px;
+    
 }
